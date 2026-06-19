@@ -1,0 +1,86 @@
+/* 全体を左右に分ける */
+.detail-container {
+    display: flex;
+    width: 100%;
+    height: 90vh; /* 画面の高さ9割を使う */
+    gap: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* 左側：コメント一覧のエリア */
+.comment-list-wrapper {
+    flex: 7.5; /* 7割5分の幅 */
+    display: flex;
+    flex-direction: column;
+}
+
+/* テーブルが入るスクロール用の枠 */
+.comment-scroll-area {
+    flex: 1;
+    overflow-y: auto; /* 溢れたらスクロール */
+    border: 2px solid #000;
+    padding: 10px;
+    background: #ffffff;
+}
+
+/* テーブルを横幅いっぱいにする */
+.comment-scroll-area table {
+    width: 100%;
+}
+
+.id{
+  width: 25px;
+  border-top: 1px solid #000;
+  border-bottom: 1px solid #000;
+}
+
+.name{
+  width: 125px;
+  border-top: 1px solid #000;
+  border-bottom: 1px solid #000;
+}
+
+.comment{
+  flex: 1;
+  border-top: 1px solid #000;
+  border-bottom: 1px solid #000;
+}
+
+.date{
+  width: 150px;
+  border-top: 1px solid #000;
+  border-bottom: 1px solid #000;
+}
+
+/* 右側：固定のフォームエリア */
+.post-form-wrapper {
+    flex: 2.5; /* 2割5分の幅 */
+    background: #f0f0f0;
+    padding: 20px;
+    border-radius: 8px;
+    height: fit-content; /* 中身の高さに合わせる */
+}
+
+/* 入力欄などの微調整 */
+textarea {
+    width: 100%;
+    margin-bottom: 10px;
+}
+input[type="number"] {
+    width: 100%;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 8px 15px;
+    cursor: pointer;
+    color: #000000;
+    background: #ffffff;
+    border-radius: 8px;
+}
+
+html {
+    scroll-behavior: smooth;
+}

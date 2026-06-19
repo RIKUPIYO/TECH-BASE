@@ -1,0 +1,11 @@
+.list-form {
+  width: 400px;       /* フォームの横幅を必ず指定する */
+  margin: 0 auto;     /* 上下は0、左右は自動（auto）で均等にする ＝ 中央寄せ */
+  
+  background-color: #ffffff;
+  padding: 30px;
+}
+
+ button{
+  border-radius: 8px;
+}

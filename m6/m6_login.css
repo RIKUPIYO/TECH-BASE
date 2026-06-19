@@ -1,0 +1,16 @@
+.container {
+  display: flex;            /* Flexboxにする */
+  justify-content: center;  /* 左右（横方向）の真ん中 */
+  align-items: center;      /* 上下（縦方向）の真ん中 */
+  
+  height: 100vh;            /* 画面の高さいっぱいに広げる（超重要！） */
+  background-color: #f5f5f5; /* わかりやすくするための背景色 */
+}
+
+/* フォーム自体の見た目（お好みで） */
+.login-form {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* 軽い影をつける */
+}
